@@ -11,6 +11,8 @@ I followed another tutorial and got a basic monster that follows me,
 but there was a problem IT KEEPT TRYING TO SHOOT ME so i googled it.
 Found nothing, finaliy i used the ai "Chat gpt" and it gave me code to make the monster chase me.
 
+![20221225085707_1](https://user-images.githubusercontent.com/86338512/210163492-fb821fc3-ff2c-4eb4-af61-bc44b62bddc7.jpg)
+
 Now i can make the map.
 
 I started with making a room making it big, and adding walls.
