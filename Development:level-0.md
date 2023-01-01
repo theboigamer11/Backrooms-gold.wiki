@@ -7,11 +7,14 @@ After that i googled "how to add textures in half life"
 and followed a tutorial and added the textures into a wad using wally.
 
 After adding texture i decided to program the monsters.
-I followed another tutorial and got a basic monster that follows me, 
+I followed another tutorial and got a basic monster that follows me,
+
+![20221225085707_1](https://user-images.githubusercontent.com/86338512/210163492-fb821fc3-ff2c-4eb4-af61-bc44b62bddc7.jpg)
+
 but there was a problem IT KEEPT TRYING TO SHOOT ME so i googled it.
 Found nothing, finaliy i used the ai "Chat gpt" and it gave me code to make the monster chase me.
 
-![20221225085707_1](https://user-images.githubusercontent.com/86338512/210163492-fb821fc3-ff2c-4eb4-af61-bc44b62bddc7.jpg)
+![20221227082344_1](https://user-images.githubusercontent.com/86338512/210163529-96540a33-8b3b-4714-ad7d-511e439d25d2.jpg)
 
 Now i can make the map.
 
