@@ -11,4 +11,4 @@ then i tried to edit the source engine
 got a bunch of errors and gave up.
 then decided to insted make it in goldsrc.
 
-and thats how it started hope you like the story
+and thats how it started,hope you like the story
