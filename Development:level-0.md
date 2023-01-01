@@ -1,4 +1,4 @@
-Develop on level 0 started with making the textues.
+Development on level 0 started with making the textues.
 I looked everywhere but could not find anywhere with the backrooms textues.
 
 Then i found the textures on google images and i know im a idiot for not looking at google images.
@@ -15,4 +15,5 @@ Now i can make the map.
 
 I started with making a room making it big, and adding walls.
 
-The story is really long so ill say that i kept doing that until we got to todays backrooms.
+The story is really long so ill say that i kept doing that until we got to todays backrooms level 0.
+Also the end part was easy to make i think it will scare pepole, well i hope so
